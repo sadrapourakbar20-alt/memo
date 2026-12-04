@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="new_expense"
+        android:enabled="true"
+        android:shortcutShortLabel="@string/sc_expense"
+        android:shortcutLongLabel="@string/sc_expense_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="com.sadra.memo"
+            android:targetClass="com.sadra.memo.MainActivity">
+            <extra android:name="start_route" android:value="tx_edit/0/0" />
+        </intent>
+    </shortcut>
+    <shortcut
+        android:shortcutId="new_income"
+        android:enabled="true"
+        android:shortcutShortLabel="@string/sc_income"
+        android:shortcutLongLabel="@string/sc_income_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="com.sadra.memo"
+            android:targetClass="com.sadra.memo.MainActivity">
+            <extra android:name="start_route" android:value="tx_edit/0/1" />
+        </intent>
+    </shortcut>
+    <shortcut
+        android:shortcutId="new_note"
+        android:enabled="true"
+        android:shortcutShortLabel="@string/sc_note"
+        android:shortcutLongLabel="@string/sc_note_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="com.sadra.memo"
+            android:targetClass="com.sadra.memo.MainActivity">
+            <extra android:name="start_route" android:value="note_edit/0" />
+        </intent>
+    </shortcut>
+    <shortcut
+        android:shortcutId="new_task"
+        android:enabled="true"
+        android:shortcutShortLabel="@string/sc_task"
+        android:shortcutLongLabel="@string/sc_task_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="com.sadra.memo"
+            android:targetClass="com.sadra.memo.MainActivity">
+            <extra android:name="start_route" android:value="task_edit/0" />
+        </intent>
+    </shortcut>
+</shortcuts>
